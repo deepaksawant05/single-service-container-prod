@@ -1,0 +1,2 @@
+gunicorn==21.2.0
+#No external deps yet (kept minimal intentionally)
